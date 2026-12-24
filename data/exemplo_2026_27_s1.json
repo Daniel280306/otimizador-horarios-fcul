@@ -1,0 +1,50 @@
+{
+  "semestre": "2026/27-S1",
+  "cadeiras": [
+    {
+      "codigo": "GR",
+      "nome": "Grafos e Redes",
+      "turmas": [
+        {"id": "GR-T1",  "tipo": "T",  "aulas": [{"dia": "seg", "inicio": "09:30", "fim": "11:00"}]},
+        {"id": "GR-TP1", "tipo": "TP", "aulas": [{"dia": "qua", "inicio": "08:00", "fim": "09:30"}]},
+        {"id": "GR-TP2", "tipo": "TP", "aulas": [{"dia": "qui", "inicio": "14:00", "fim": "15:30"}]}
+      ]
+    },
+    {
+      "codigo": "IIO",
+      "nome": "Introdução à Investigação Operacional",
+      "turmas": [
+        {"id": "IIO-T1",  "tipo": "T",  "aulas": [{"dia": "ter", "inicio": "11:00", "fim": "12:30"}]},
+        {"id": "IIO-TP1", "tipo": "TP", "aulas": [{"dia": "ter", "inicio": "14:00", "fim": "15:30"}]},
+        {"id": "IIO-TP2", "tipo": "TP", "aulas": [{"dia": "sex", "inicio": "09:30", "fim": "11:00"}]}
+      ]
+    },
+    {
+      "codigo": "LEI",
+      "nome": "Laboratório de Estatística I",
+      "turmas": [
+        {"id": "LEI-T1",  "tipo": "T",  "aulas": [{"dia": "seg", "inicio": "11:00", "fim": "12:30"}]},
+        {"id": "LEI-PL1", "tipo": "PL", "aulas": [{"dia": "qui", "inicio": "14:00", "fim": "16:00"}]},
+        {"id": "LEI-PL2", "tipo": "PL", "aulas": [{"dia": "qua", "inicio": "10:00", "fim": "12:00"}]}
+      ]
+    },
+    {
+      "codigo": "PGP",
+      "nome": "Planeamento e Gestão de Projeto",
+      "turmas": [
+        {"id": "PGP-T1",  "tipo": "T",  "aulas": [{"dia": "qua", "inicio": "14:00", "fim": "15:30"}]},
+        {"id": "PGP-TP1", "tipo": "TP", "aulas": [{"dia": "seg", "inicio": "14:00", "fim": "15:30"}]},
+        {"id": "PGP-TP2", "tipo": "TP", "aulas": [{"dia": "ter", "inicio": "08:00", "fim": "09:30"}]}
+      ]
+    },
+    {
+      "codigo": "CSS",
+      "nome": "Construção de Sistemas de Software",
+      "turmas": [
+        {"id": "CSS-T1",  "tipo": "T",  "aulas": [{"dia": "qui", "inicio": "09:30", "fim": "11:00"}]},
+        {"id": "CSS-PL1", "tipo": "PL", "aulas": [{"dia": "sex", "inicio": "11:00", "fim": "13:00"}]},
+        {"id": "CSS-PL2", "tipo": "PL", "aulas": [{"dia": "ter", "inicio": "14:00", "fim": "16:00"}]}
+      ]
+    }
+  ]
+}
