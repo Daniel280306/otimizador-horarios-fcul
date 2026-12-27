@@ -44,7 +44,7 @@ Python 3.11+ · OR-Tools (CP-SAT) · pytest · GitHub Actions · matplotlib · S
 🚧 Em construção
 
 - [x] 1. Estrutura do projeto e descrição do problema
-- [ ] 2. Modelo de dados (cadeiras, turmas, horários em JSON) e validação
+- [x] 2. Modelo de dados (cadeiras, turmas, horários em JSON) e validação
 - [ ] 3. Modelo CP-SAT básico (restrições sem otimização)
 - [ ] 4. Função objetivo com pesos configuráveis
 - [ ] 5. Testes automáticos (pytest) e integração contínua (GitHub Actions)
@@ -55,7 +55,12 @@ Python 3.11+ · OR-Tools (CP-SAT) · pytest · GitHub Actions · matplotlib · S
 
 ## Como correr
 
-*(em breve)*
+```bash
+python -m venv .venv
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+pytest
+```
 
 ## Autor
 
